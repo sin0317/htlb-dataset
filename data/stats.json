@@ -2,28 +2,28 @@
  "meta": {
   "source": "高性价比人生指南",
   "source_repo": "https://github.com/eternity4719/HowToLiveBetter",
-  "upstream_commit": "2e130ee6f9ff4d60bba9d55f78d7b7acfe57f467",
-  "synced_at": "2026-11-29T03:01:25Z",
+  "upstream_commit": "1b03ea8859006caef74b56a1be02402f03e88767",
+  "synced_at": "2026-11-30T03:25:23Z",
   "license": "CC BY 4.0（正文）",
   "generated_by": "build.py"
  },
  "stats": {
-  "entries": 774,
-  "sections": 34,
+  "entries": 785,
+  "sections": 35,
   "grade": {
-   "A": 497,
-   "B": 225,
-   "C": 52
+   "A": 498,
+   "B": 232,
+   "C": 55
   },
   "disputed": 90,
   "evidence_flagged": 5,
   "todo": 0,
-  "links": 2601,
-  "refs": 576,
+  "links": 2660,
+  "refs": 602,
   "ratio": {
    "极高": 123,
-   "高": 343,
-   "一般": 308
+   "高": 348,
+   "一般": 314
   },
   "per_section": [
    {
@@ -84,13 +84,13 @@
    {
     "no": 6,
     "title": "反面清单",
-    "entries": 35,
+    "entries": 37,
     "A": 19,
     "B": 12,
-    "C": 4,
+    "C": 6,
     "极高": 3,
-    "高": 15,
-    "一般": 17
+    "高": 16,
+    "一般": 18
    },
    {
     "no": 7,
@@ -399,6 +399,17 @@
     "极高": 3,
     "高": 4,
     "一般": 7
+   },
+   {
+    "no": 35,
+    "title": "大灾难：准备到什么程度划算",
+    "entries": 9,
+    "A": 1,
+    "B": 7,
+    "C": 1,
+    "极高": 0,
+    "高": 4,
+    "一般": 5
    }
   ]
  }
