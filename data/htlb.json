@@ -2,8 +2,8 @@
  "meta": {
   "source": "高性价比人生指南",
   "source_repo": "https://github.com/eternity4719/HowToLiveBetter",
-  "upstream_commit": "2e42ee1ff7cc41a76794dea07e78f6efb6226cc4",
-  "synced_at": "2026-12-20T00:54:22Z",
+  "upstream_commit": "9c131a544024b9b9592e4ab87d51cc0b8b5a054a",
+  "synced_at": "2026-12-21T01:13:54Z",
   "license": "CC BY 4.0（正文）",
   "generated_by": "build.py"
  },
@@ -15919,7 +15919,7 @@
    "cost_text": "不花钱。",
    "plain": "皮肤烫红、说话含糊、意识混乱是热射病。体温能在 10 到 15 分钟里升到 41 ℃以上，重症的病死率极高。立刻挪到阴凉通风处、脱掉衣服、用凉水和湿毛巾降温，同时打 120。意识不清的一口水都不要喂。",
    "benefit_text": "美国国家气象局：热射病是「严重的医疗急症」。它的表现是体温高于 103°F（39.4°C）、意识混乱、说话含糊、皮肤发烫发红。处理是立刻叫急救、移到凉处、用凉水和湿布降温、「不要给液体」。热衰竭的表现是大汗、乏力、皮肤湿冷、脉快而弱，处理是移到凉处、松开衣服、小口喝水。呕吐、恶化或者超过 1 小时不缓解就就医。云南省疾控局提示：立即转移到阴凉通风处，用冷湿毛巾降温，意识清醒的补含盐饮料，症状严重的立即拨打急救电话。它还说重症热射病「病死率极高」。中国疾控中心提示：先降温，后转运，在病人失去意识后的「黄金半小时」内降温。有条件的，无基础疾病的青壮年可以用冷水浸泡快速降温，老人和有基础病的往皮肤上喷水、靠蒸发降温。荒野医学会 2024 年更新的热病指南说，冷水浸泡是治重症中暑最重要的办法，降温最快。没有冰水就用手边最凉的水，泡不了就喷水加扇风，速度大约是浸泡的一半。美国职业安全卫生研究所（NIOSH）说，热射病发作时体温能在 10 到 15 分钟内升到 106°F（约 41 ℃）以上。它列的症状里有「皮肤又热又干，或者大量出汗」。中国疾控 2014 年版中暑指南列的热射病表现有「皮肤红、热、且干燥无汗」，处理要求「不要给病人喝水」，病人呕吐就翻成侧躺，保持呼吸道通畅",
-   "source_text": "US National Weather Service. Heat Related Illnesses. <https://www.weather.gov/safety/heat-illness> ; 云南省疾控局 (2026). 出现这些症状，你可能是中暑了. <https://ynsjkj.yn.gov.cn/html/2026/jikongkepu_0719/2606.html> ; 中国疾病预防控制中心. 高温天气，中国疾控中心提醒您谨防中暑：「如有条件可用冷水浸泡的方法对无基础疾病的青壮年快速降温。老人和有基础疾病的患者可向皮肤喷水通过蒸发降温。降温应遵循\"先降温，后转运\" 的原则」. <https://www.chinacdc.cn/jkkp/ggws/hjyssj/202409/t20240906_296985.html> ; 国家卫生健康委 (2010). 高温中暑预防知识要点. <https://www.nhc.gov.cn/wjw/jbyfykz/201007/1edb19b7dd4e4bdf8da5ea45f4a64e23.shtml> ; Eifling KP 等 (2024). Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update. Wilderness & Environmental Medicine 35(1_suppl):112S-127S. <https://doi.org/10.1177/10806032241227924>（正文站点拒绝自动抓取，具体推荐按荒野医学会官网的更新摘要核对：「cold water immersion … is the most important method of treating severe heat illness」「If CWI is unavailable, evaporative cooling is the recommended second-line treatment. … generally half as fast as CWI」<https://wms.org/magazine/magazine/1540/Heat-Illness-CPG/default.aspx>）；Lipman GS 等 (2019). 同指南 2019 版. <https://doi.org/10.1016/j.wem.2018.10.004>；US CDC/NIOSH. Heat-related Illnesses：「When heat stroke occurs, the body temperature can rise to 106°F or higher within 10 to 15 minutes」「Hot, dry skin or profuse sweating」. <https://www.cdc.gov/niosh/heat-stress/about/illnesses.html>；中国疾病预防控制中心职业卫生与中毒控制所 (2014). 公众高温中暑预防与紧急处理指南（2014 版）. <https://niohp.chinacdc.cn/sndt/201405/t20140530_97623.htm>",
+   "source_text": "US National Weather Service. Heat Related Illnesses. <https://www.weather.gov/safety/heat-illness> ; 云南省疾控局 (2026). 出现这些症状，你可能是中暑了. <https://ynsjkj.yn.gov.cn/html/2026/jikongkepu_0719/2606.html> ; 中国疾病预防控制中心. 高温天气，中国疾控中心提醒您谨防中暑：「如有条件可用冷水浸泡的方法对无基础疾病的青壮年快速降温。老人和有基础疾病的患者可向皮肤喷水通过蒸发降温。降温应遵循\"先降温，后转运\" 的原则」. <https://www.chinacdc.cn/jkkp/ggws/hjyssj/202409/t20240906_296985.html> ; 国家卫生健康委 (2010). 高温中暑预防知识要点. <https://www.nhc.gov.cn/wjw/jbyfykz/201007/1edb19b7dd4e4bdf8da5ea45f4a64e23.shtml> ; Eifling KP 等 (2024). Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update. Wilderness & Environmental Medicine 35(1_suppl):112S-127S. <https://doi.org/10.1177/10806032241227924>（正文站点拒绝自动抓取，具体推荐按荒野医学会官网的更新摘要核对：「cold water immersion … is the most important method of treating severe heat illness」「If CWI is unavailable, evaporative cooling is the recommended second-line treatment. … generally half as fast as CWI」<https://wms.org/magazine/magazine/1540/Heat-Illness-CPG/default.aspx>）；Lipman GS 等 (2019). Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2019 Update. Wilderness & Environmental Medicine 30(4S):S33-S46. <https://doi.org/10.1016/j.wem.2018.10.004>；US CDC/NIOSH. Heat-related Illnesses：「When heat stroke occurs, the body temperature can rise to 106°F or higher within 10 to 15 minutes」「Hot, dry skin or profuse sweating」. <https://www.cdc.gov/niosh/heat-stress/about/illnesses.html>；中国疾病预防控制中心职业卫生与中毒控制所 (2014). 公众高温中暑预防与紧急处理指南（2014 版）. <https://niohp.chinacdc.cn/sndt/201405/t20140530_97623.htm>",
    "sources": [
     "https://www.weather.gov/safety/heat-illness",
     "https://ynsjkj.yn.gov.cn/html/2026/jikongkepu_0719/2606.html",
@@ -22824,7 +22824,7 @@
    "todo": false,
    "cost_text": "不花钱。出发前多问一句。",
    "plain": "要不要去外地看病，原则上由二、三级医院副主任医师以上的医生评估。临时外出就医报销多少，和在参保地同级别医院会有差别，具体看本地规定。出发前在本地问一句，比人到了外地才发现报得少强。",
-   "benefit_text": "跨统筹地区、跨省异地就医的必要性，原则上由二、三级医院副主任医师及以上职称人员评估。跨统筹地区就是跨出自己的医保参保地。去外地看有没有必要，原则上要由够级别的医生开口。跨省临时外出就医人员的报销水平，与参保地同级别机构保持合理差异。在外地看同样的病，报回来的钱会比在家少一截",
+   "benefit_text": "跨统筹地区、跨省异地就医的必要性，原则上由二、三级医院副主任医师及以上职称人员评估。跨统筹地区就是跨出自己的医保参保地。去外地看有没有必要，原则上要由够级别的医生开口。跨省临时外出就医人员的报销水平，与参保地同级别机构保持合理差异。在外地看同样的病，报回来的钱会比在家少一截。",
    "source_text": "国务院办公厅 (2026). 关于加快建设分级诊疗体系的若干措施. <https://www.gov.cn/zhengce/zhengceku/202604/content_7065031.htm>：「原则上由二、三级医院副主任医师及以上职称人员评估患者跨统筹地区、跨省异地就医的必要性。」「进一步强化异地就医直接结算管理服务，跨省临时外出就医人员报销水平与参保地同级别医疗机构报销水平保持合理差异。」",
    "sources": [
     "https://www.gov.cn/zhengce/zhengceku/202604/content_7065031.htm"
@@ -24118,7 +24118,7 @@
     "https://www.gov.cn/zhengce/zhengceku/202403/content_6940159.htm"
    ],
    "link_count": 2,
-   "note": "法规没写「显著方式」具体长什么样。稳妥的做法是每次扣钱前单独发一条提醒，并把发送记录留下来，被投诉时拿得出证据。站在用户这边怎么关自动续费，见第 5 节第 1 条（关掉所有自动续费）\n\n## 许可\n\n正文按 [CC BY 4.0](../LICENSE) 发布，转载、改编要写明出处并附原文链接。代码用 [MIT](../LICENSE-CODE)。",
+   "note": "法规没写「显著方式」具体长什么样。稳妥的做法是每次扣钱前单独发一条提醒，并把发送记录留下来，被投诉时拿得出证据。站在用户这边怎么关自动续费，见第 5 节第 1 条（关掉所有自动续费）\n\n## 许可\n\n正文按 [CC BY 4.0](../LICENSE) 发布，转载、改编要写明出处（「高性价比人生指南」，作者刘宇航）并附原文链接。代码用 [MIT](../LICENSE-CODE)。",
    "refs": [
     {
      "section": 5,
