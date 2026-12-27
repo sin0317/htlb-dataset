@@ -2,28 +2,28 @@
  "meta": {
   "source": "高性价比人生指南",
   "source_repo": "https://github.com/eternity4719/HowToLiveBetter",
-  "upstream_commit": "008e5d20ca17d39f9ee666adc95e1d030159d0d3",
-  "synced_at": "2026-12-26T02:18:17Z",
+  "upstream_commit": "f47ddcde08955b6d89d22a3723bab213d01a6082",
+  "synced_at": "2026-12-27T01:29:00Z",
   "license": "CC BY 4.0（正文）",
   "generated_by": "build.py"
  },
  "stats": {
-  "entries": 785,
+  "entries": 786,
   "sections": 35,
   "grade": {
    "A": 493,
-   "B": 237,
+   "B": 238,
    "C": 55
   },
-  "disputed": 90,
+  "disputed": 91,
   "evidence_flagged": 5,
   "todo": 0,
-  "links": 2691,
-  "refs": 602,
+  "links": 2696,
+  "refs": 604,
   "ratio": {
    "极高": 123,
    "高": 348,
-   "一般": 314
+   "一般": 315
   },
   "per_section": [
    {
@@ -84,13 +84,13 @@
    {
     "no": 6,
     "title": "反面清单",
-    "entries": 37,
+    "entries": 38,
     "A": 19,
-    "B": 12,
+    "B": 13,
     "C": 6,
     "极高": 3,
     "高": 16,
-    "一般": 18
+    "一般": 19
    },
    {
     "no": 7,
