@@ -2,8 +2,8 @@
  "meta": {
   "source": "高性价比人生指南",
   "source_repo": "https://github.com/eternity4719/HowToLiveBetter",
-  "upstream_commit": "f47ddcde08955b6d89d22a3723bab213d01a6082",
-  "synced_at": "2026-12-29T04:12:45Z",
+  "upstream_commit": "f815023febc29efecb7e128aa744b50437d8b2f7",
+  "synced_at": "2026-12-30T02:40:06Z",
   "license": "CC BY 4.0（正文）",
   "generated_by": "build.py"
  },
@@ -18,7 +18,7 @@
   "disputed": 91,
   "evidence_flagged": 5,
   "todo": 0,
-  "links": 2696,
+  "links": 2700,
   "refs": 604,
   "ratio": {
    "极高": 123,
